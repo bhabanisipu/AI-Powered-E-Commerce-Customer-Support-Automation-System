@@ -1,0 +1,57 @@
+[
+    {
+        "product_id": "PROD001",
+        "product_name": "iPhone 17",
+        "category": "Smartphone",
+        "brand": "Apple",
+        "price": 79999,
+        "currency": "INR",
+        "stock": 25,
+        "rating": 4.7,
+        "description": "Apple iPhone 17 with advanced camera system, powerful processor and high-resolution display."
+    },
+    {
+        "product_id": "PROD002",
+        "product_name": "Dell Inspiron 15",
+        "category": "Laptop",
+        "brand": "Dell",
+        "price": 65000,
+        "currency": "INR",
+        "stock": 18,
+        "rating": 4.4,
+        "description": "Dell Inspiron 15 laptop suitable for students, professionals and everyday computing."
+    },
+    {
+        "product_id": "PROD003",
+        "product_name": "Sony WH-1000XM6",
+        "category": "Headphones",
+        "brand": "Sony",
+        "price": 34999,
+        "currency": "INR",
+        "stock": 30,
+        "rating": 4.8,
+        "description": "Premium wireless noise-cancelling headphones with high-quality audio and long battery life."
+    },
+    {
+        "product_id": "PROD004",
+        "product_name": "Samsung Galaxy S26",
+        "category": "Smartphone",
+        "brand": "Samsung",
+        "price": 74999,
+        "currency": "INR",
+        "stock": 20,
+        "rating": 4.6,
+        "description": "Samsung flagship smartphone with an advanced camera, powerful performance and premium display."
+    },
+    {
+        "product_id": "PROD005",
+        "product_name": "HP Pavilion Laptop",
+        "category": "Laptop",
+        "brand": "HP",
+        "price": 72000,
+        "currency": "INR",
+        "stock": 12,
+        "rating": 4.3,
+        "description": "HP Pavilion laptop designed for productivity, entertainment and everyday professional use."
+    }
+]

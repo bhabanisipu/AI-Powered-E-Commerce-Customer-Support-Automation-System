@@ -1,0 +1,62 @@
+[
+    {
+        "order_id": "ORD101",
+        "customer_id": "CUST001",
+        "product_id": "PROD001",
+        "product_name": "iPhone 17",
+        "quantity": 1,
+        "order_date": "2026-11-28",
+        "status": "Shipped",
+        "expected_delivery": "2026-12-05",
+        "payment_status": "Paid",
+        "refund_status": "Not Requested"
+    },
+    {
+        "order_id": "ORD102",
+        "customer_id": "CUST002",
+        "product_id": "PROD002",
+        "product_name": "Dell Inspiron 15",
+        "quantity": 1,
+        "order_date": "2026-11-25",
+        "status": "Delivered",
+        "expected_delivery": "2026-11-30",
+        "payment_status": "Paid",
+        "refund_status": "Eligible for Return"
+    },
+    {
+        "order_id": "ORD103",
+        "customer_id": "CUST003",
+        "product_id": "PROD003",
+        "product_name": "Sony WH-1000XM6",
+        "quantity": 1,
+        "order_date": "2026-11-29",
+        "status": "Processing",
+        "expected_delivery": "2026-12-07",
+        "payment_status": "Paid",
+        "refund_status": "Not Requested"
+    },
+    {
+        "order_id": "ORD104",
+        "customer_id": "CUST004",
+        "product_id": "PROD004",
+        "product_name": "Samsung Galaxy S26",
+        "quantity": 1,
+        "order_date": "2026-11-20",
+        "status": "Delivered",
+        "expected_delivery": "2026-11-25",
+        "payment_status": "Paid",
+        "refund_status": "Refund Requested"
+    },
+    {
+        "order_id": "ORD105",
+        "customer_id": "CUST005",
+        "product_id": "PROD005",
+        "product_name": "HP Pavilion Laptop",
+        "quantity": 1,
+        "order_date": "2026-11-27",
+        "status": "Out for Delivery",
+        "expected_delivery": "2026-12-03",
+        "payment_status": "Paid",
+        "refund_status": "Not Requested"
+    }
+]
